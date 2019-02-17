@@ -1,3 +1,2 @@
-[Home](https://github.com/oOBoomberOo/boomber_utils/wiki)
-* Modules
- - [Advanced NBT](https://github.com/oOBoomberOo/boomber_utils/wiki/advanced_nbt)
+[Home](https://github.com/oOBoomberOo/boomber_utils/wiki)  
+[Advanced NBT](https://github.com/oOBoomberOo/boomber_utils/wiki/advanced_nbt)
