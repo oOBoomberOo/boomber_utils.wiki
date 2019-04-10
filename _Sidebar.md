@@ -2,3 +2,4 @@
 - [Advanced NBT](https://github.com/oOBoomberOo/boomber_utils/wiki/advanced_nbt)  
 - [Teleportation](https://github.com/oOBoomberOo/boomber_utils/wiki/teleportation_api)
 - [Ramdomizer](https://github.com/oOBoomberOo/boomber_utils/wiki/ramdomizer)
+- [Light Detector](https://github.com/oOBoomberOo/boomber_utils/wiki/light_detector)
