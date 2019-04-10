@@ -1,6 +1,4 @@
 # Welcome to the Boomber's Utility wiki!
-This datapack is currently made up of Randomizer, Teleportation and NBT manipulator API.
+This datapack is intended to reduce the complexity of datapacking by having pre-build module do the job for datapacker such as teleportation api that take scoreboard input as coordinate and teleports entity to that location or Randomizer that can generate a random number from a given range.
 
-Look at the sidebar to the right!
-
-(This wiki is still very much WIP)
+For more information use sidebar on the right side to navigate.
