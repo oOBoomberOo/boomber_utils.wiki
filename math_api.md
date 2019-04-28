@@ -1,7 +1,7 @@
-# [Math API](#math_api) [Dev]
+# [Math API](#math_api)
 Contain many mathematic functions such as sin(), acos(), pow(), etc.
 
-## [Table of contents](#table-of-contents)
+## <a href="#table" name="table">Table of contents</a>
 - [Convention](#convention)
 - [Operation](#operation)
   - [pow()](#pow)
@@ -13,14 +13,14 @@ Contain many mathematic functions such as sin(), acos(), pow(), etc.
   - [acos()](#acos)
   - [atan()](#atan)
 
-## [Convention](#convention)
+## <a href="#table" name="convention">Convention</a>
 * When you see a string that start with "#" such as `#bb.math.foo` you can always assume that this is a scoreboard selector of objective `bb.variable`.  
 So if I say `#bb.math.foo = 42` it'll translate to `/scoreboard players set #bb.math.foo bb.variable 42`
 * `#bb.math.result` will **always** be where the result of math API be.
 
-## [Operation](#operation)
+## <a href="#table" name="operation">Operation</a>
 
-### [pow()](#pow) 
+### <a href="#operation" name="pow">pow()</a>
 Power function of an integer, i.e. `2^8`  
 Function: `boomber:math/power`  
 Input:  
@@ -35,9 +35,9 @@ Return: value of `base^power`
 Return: #bb.math.result = 256
 ```
 
-## [Trigonometry](#trigonometry)
+## <a href="#table" name="trigonometry">Trigonometry</a>
 
-### [sin()](#sin)
+### <a href="#trigonometry" name="sin">sin()</a>
 Sine function  
 Function: `boomber:math/sin`    
 Input: `#bb.math.input.angle`: an angle in degree  
@@ -49,7 +49,7 @@ Return: value of `sin(θ) * 1000`
 Return: #bb.math.result = 1000
 ```
 
-### [cos()](#cos)
+### <a href="#trigonometry" name="cos">cos()</a>
 Cosine function  
 Function: `boomber:math/cos`    
 Input: `#bb.math.input.angle`: an angle in degree  
@@ -61,7 +61,7 @@ Return: value of `cos(θ) * 1000`
 Return: #bb.math.result = 0
 ```
 
-### [tan()](#tan)
+### <a href="#trigonometry" name="tan">tan()</a>
 Tangent function  
 Function: `boomber:math/tan`    
 Input: `#bb.math.input.angle`: an angle in degree  
@@ -74,7 +74,7 @@ Return: value of `tan(θ) * 1000`
 Return: #bb.math.result = 1000
 ```
 
-### [asin()](#asin)
+### <a href="#trigonometry" name="asin">asin()</a>
 Inverse sine function  
 Functino: `boomber:math/asin`    
 Input: `#bb.math.input.number`: integer in range [-1000, 1000]  
@@ -87,7 +87,7 @@ Return: value of `asin(number/1000)` in degrees (range [-90, 90])
 Return: #bb.math.result = 45
 ```
 
-### [acos()](#acos)
+### <a href="#trigonometry" name="acos">acos()</a>
 Inverse cosine function   
 Function: `boomber:math/acos`    
 Input: `#bb.math.input.number`: integer in range [-1000, 1000]  
@@ -100,7 +100,7 @@ Return: value of `asin(number/1000)` in degrees (range [0, 180])
 Return: #bb.math.result = 180
 ```
 
-### [atan()](#atan)
+### <a href="#trigonometry" name="atan">atan()</a>
 Inverse tangent function  
 Function: `boomber:math/atan`  
 Input: `#bb.math.input.number`: integer in range [-2147483648, 2147483648]  
