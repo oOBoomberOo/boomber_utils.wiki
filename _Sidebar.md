@@ -3,3 +3,5 @@
 - [Teleportation](https://github.com/oOBoomberOo/boomber_utils/wiki/teleportation_api)
 - [Randomizer](https://github.com/oOBoomberOo/boomber_utils/wiki/ramdomizer)
 - [Light Detector](https://github.com/oOBoomberOo/boomber_utils/wiki/light_detector)
+- [Math API](https://github.com/oOBoomberOo/boomber_utils/wiki/math_api)
+- [Identification API](https://github.com/oOBoomberOo/boomber_utils/wiki/identification_api)
