@@ -4,4 +4,6 @@
 - [Randomizer](https://github.com/oOBoomberOo/boomber_utils/wiki/ramdomizer)
 - [Light Detector](https://github.com/oOBoomberOo/boomber_utils/wiki/light_detector)
 - [Math API](https://github.com/oOBoomberOo/boomber_utils/wiki/math_api)
+  - [Number System](https://github.com/oOBoomberOo/boomber_utils/wiki/math_api.number)
+  - [Functions](https://github.com/oOBoomberOo/boomber_utils/wiki/math_api.function)
 - [Identification API](https://github.com/oOBoomberOo/boomber_utils/wiki/identification_api)
